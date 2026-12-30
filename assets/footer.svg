@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <rect width="1200" height="170" fill="#f5f0df"/>
+  <path d="M0 25Q150 5 300 25T600 25T900 25T1200 25"
+        fill="none" stroke="#292b29" stroke-width="2.5"/>
+  <path d="M0 32Q150 12 300 32T600 32T900 32T1200 32"
+        fill="none" stroke="#4b9e8c" stroke-width="2"/>
+  <g font-family="Comic Sans MS, cursive" text-anchor="middle">
+    <text x="600" y="85" font-size="24" font-weight="bold" fill="#292b29">
+      Thanks for using Baileys!
+      <animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="115" font-size="16" fill="#68675f">
+      Don't forget to leave a star on the repository.
+    </text>
+    <text x="600" y="145" font-size="12" letter-spacing="3" fill="#4b9e8c">
+      DRAWN WITH CARE • XSAT10
+    </text>
+  </g>
+  <g fill="none" stroke="#292b29" stroke-width="2">
+    <path d="M180 85l8-18 8 18 18 8-18 8-8 18-8-18-18-8z"/>
+    <path d="M1000 85l8-18 8 18 18 8-18 8-8 18-8-18-18-8z"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="90" viewBox="0 0 700 90">
+  <rect width="700" height="90" fill="#f5f0df"/>
+  <g font-family="Comic Sans MS, cursive" font-size="16" text-anchor="middle" fill="#292b29">
+    <g transform="translate(65 15)">
+      <rect width="110" height="55" rx="10" fill="#d8eee3" stroke="#292b29" stroke-width="2"/>
+      <text x="55" y="34">Node.js</text>
+    </g>
+    <g transform="translate(195 15)">
+      <rect width="110" height="55" rx="10" fill="#f5dfb7" stroke="#292b29" stroke-width="2"/>
+      <text x="55" y="34">JavaScript</text>
+    </g>
+    <g transform="translate(325 15)">
+      <rect width="110" height="55" rx="10" fill="#dcd9ef" stroke="#292b29" stroke-width="2"/>
+      <text x="55" y="34">TypeScript</text>
+    </g>
+    <g transform="translate(455 15)">
+      <rect width="110" height="55" rx="10" fill="#d8eee3" stroke="#292b29" stroke-width="2"/>
+      <text x="55" y="34">GitHub</text>
+    </g>
+  </g>
+  <path d="M20 80Q350 87 680 80" fill="none" stroke="#4b9e8c" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

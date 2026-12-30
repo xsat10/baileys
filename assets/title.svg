@@ -1,0 +1,20 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="100" viewBox="0 0 850 100">
+  <rect width="850" height="100" fill="#f5f0df"/>
+  <text x="425" y="42" text-anchor="middle"
+        font-family="Comic Sans MS, cursive" font-size="29"
+        font-weight="bold" fill="#292b29">
+    xsat10/Baileys
+  </text>
+  <path d="M230 55Q425 67 620 55" fill="none"
+        stroke="#4b9e8c" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="0 400;400 0;400 0"
+             dur="4s" repeatCount="indefinite"/>
+  </path>
+  <text x="425" y="83" text-anchor="middle"
+        font-family="Comic Sans MS, cursive" font-size="14"
+        fill="#68675f">
+    Fast. Stable. Powerful. Built for WhatsApp Bots.
+    <animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/>
+  </text>
+</svg>
