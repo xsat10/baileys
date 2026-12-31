@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="55" viewBox="0 0 1200 55">
+  <rect width="1200" height="55" fill="#f5f0df"/>
+  <path d="M15 27Q150 18 300 27T600 27T900 27T1185 27"
+        fill="none" stroke="#292b29" stroke-width="2.5"
+        stroke-linecap="round" stroke-dasharray="8 5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-52" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M15 33Q150 25 300 33T600 33T900 33T1185 33"
+        fill="none" stroke="#4b9e8c" stroke-width="1.5"/>
+  <g>
+    <path d="M600 12L615 27 600 42 585 27Z" fill="#d8eee3" stroke="#292b29" stroke-width="2"/>
+    <circle cx="600" cy="27" r="3" fill="#4b9e8c"/>
+    <animateTransform attributeName="transform" type="rotate"
+      from="0 600 27" to="360 600 27" dur="10s" repeatCount="indefinite"/>
+  </g>
+</svg>

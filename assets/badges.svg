@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="65" viewBox="0 0 1000 65">
+  <rect width="1000" height="65" fill="#f5f0df"/>
+
+  <g font-family="Comic Sans MS, cursive" font-size="15" font-weight="bold">
+    <g transform="translate(5 8)">
+      <rect width="185" height="45" rx="9" fill="#d8eee3" stroke="#292b29" stroke-width="2"/>
+      <text x="92" y="28" text-anchor="middle" fill="#292b29">Node.js 18+</text>
+    </g>
+    <g transform="translate(205 8)">
+      <rect width="185" height="45" rx="9" fill="#e1edc9" stroke="#292b29" stroke-width="2"/>
+      <text x="92" y="28" text-anchor="middle" fill="#292b29">WhatsApp API</text>
+    </g>
+    <g transform="translate(405 8)">
+      <rect width="185" height="45" rx="9" fill="#f5dfb7" stroke="#292b29" stroke-width="2"/>
+      <text x="92" y="28" text-anchor="middle" fill="#292b29">JavaScript</text>
+    </g>
+    <g transform="translate(605 8)">
+      <rect width="185" height="45" rx="9" fill="#dcd9ef" stroke="#292b29" stroke-width="2"/>
+      <text x="92" y="28" text-anchor="middle" fill="#292b29">TypeScript</text>
+    </g>
+    <g transform="translate(805 8)">
+      <rect width="185" height="45" rx="9" fill="#d8eee3" stroke="#292b29" stroke-width="2"/>
+      <text x="92" y="28" text-anchor="middle" fill="#292b29">Active Project</text>
+    </g>
+  </g>
+</svg>

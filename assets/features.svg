@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="75" viewBox="0 0 850 75">
+  <rect width="850" height="75" fill="#f5f0df"/>
+  <g font-family="Comic Sans MS, cursive" font-size="19" font-weight="bold" fill="#292b29">
+    <text x="425" y="27" text-anchor="middle">
+      ✎ Fix Bug Pairing
+      <animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="425" y="55" text-anchor="middle" font-size="15" fill="#4b9e8c">
+      RichMessage • stringSplitting • noSelfSync • Custom Pairing
+    </text>
+  </g>
+  <path d="M180 65Q425 72 670 65" fill="none" stroke="#292b29" stroke-width="2" stroke-linecap="round"/>
+</svg>
